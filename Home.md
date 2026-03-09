@@ -32,7 +32,7 @@ The result is a portable base64 token that can only be decrypted by someone who 
 <p>but you can run it locally or on any platform that supports Python.</p>
 <blockquote>
 <p><strong>Live demo:</strong> <a href="https://qsyzm.onrender.com">https://qsyzm.onrender.com</a></p>
-<p>⚠️ The live demo is running with <strong>15 identical test keys</strong> (all set to the same value) for demonstration purposes only. This significantly weakens the XOR layer. In a real deployment, all 15 keys must be unique cryptographically random values — generated with <code>python engine.py generate-keys</code>.</p>
+
 </blockquote>
 <hr>
 <h2>Feature Overview</h2>
