@@ -19,8 +19,8 @@
 <hr>
 <h2>What Is This?</h2>
 <p>QSYZM is a self-hosted, zero-knowledge encryption service through web. It takes a plaintext message and encrypts it through two independent layers of processes:
-- a 3-key XOR cascade (controlled by a user-selected route) 
-- followed by AES-256-GCM (controlled by a user given password). 
+<li> a 3-key XOR cascade (controlled by a user-selected route) </li>
+<li> followed by AES-256-GCM (controlled by a user given password).</li> 
 
 The result is a portable base64 token that can only be decrypted by someone who knows both the exact route and the exact password.</p>
 <p>The server is genuinely blind. It never stores, logs, or echoes the route or password. It only ever sees the final encrypted token.</p>
@@ -56,11 +56,7 @@ The result is a portable base64 token that can only be decrypted by someone who 
 </ul>
 <h3>Web UI</h3>
 <ul>
-<li>Single-page dark interface with a spy-tech aesthetic — animated scanline overlay, scrolling grid background, glitch logo effect.</li>
-<li>Interactive 3×5 route grid with per-layer accent colors (cyan / green / amber).</li>
-<li>Encrypt and Decrypt buttons are disabled until all three inputs (message, password, and route) are complete.</li>
-<li>One-click copy for output tokens and decrypted messages.</li>
-<li>Color-coded output panel: cyan for success, red for auth failure, amber for rate-limit lockout.</li>
+A simple and easy to use web UI that you can always customize.
 </ul>
 <h3>API</h3>
 <ul>
@@ -139,7 +135,7 @@ QSYZM_KEY_L2_B5 | ✅ Yes | 64 hex characters (32 bytes)
 
 ## Generating Secret Keys
 
-Run this once in your project folder:
+You can generate keys the way you want. My favourite way is to run this once in your project folder:
 
 ```bash
 python engine.py generate-keys
@@ -147,7 +143,7 @@ python engine.py generate-keys
 
 This outputs all 15 keys in `KEY=value` format. Copy the value **after the `=` sign only** into each environment variable field. Do not include the variable name or the `=` character.
 
-> ⚠️ Do this **once only**. If you regenerate keys, every token ever encrypted with the old keys becomes permanently unrecoverable. Store the output in a secrets manager or your hosting platform's secure environment variable store — never in your Git repository.
+> ⚠️ Do this **once only**. If you regenerate keys, <strong> every token ever encrypted with the old keys becomes permanently unrecoverable.</strong> Store the output in a secrets manager or your hosting platform's secure environment variable store — never in your Git repository or any other public folder.
 
 ---
 
