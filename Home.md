@@ -18,8 +18,12 @@
 </ol>
 <hr>
 <h2>What Is This?</h2>
-<p>QSYZM is a self-hosted, zero-knowledge encryption web service. It takes a plaintext message and encrypts it through two independent layers — a 3-key XOR cascade (controlled by a user-selected route) followed by AES-256-GCM (controlled by a user-supplied password). The result is a portable base64 token that can only be decrypted by someone who knows both the exact route and the exact password.</p>
-<p>The server is genuinely blind. It never stores, logs, or echoes the route or password at any point. It only ever sees the final encrypted token.</p>
+<p>QSYZM is a self-hosted, zero-knowledge encryption service through web. It takes a plaintext message and encrypts it through two independent layers of processes:
+- a 3-key XOR cascade (controlled by a user-selected route) 
+- followed by AES-256-GCM (controlled by a user given password). 
+
+The result is a portable base64 token that can only be decrypted by someone who knows both the exact route and the exact password.</p>
+<p>The server is genuinely blind. It never stores, logs, or echoes the route or password. It only ever sees the final encrypted token.</p>
 <p>It is designed to be hosted for free using:</p>
 <ul>
 <li><strong>Render</strong> — for the Python web server</li>
