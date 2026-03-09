@@ -131,6 +131,8 @@ QSYZM_KEY_L2_B5 | ✅ Yes | 64 hex characters (32 bytes)
 <p><strong>Note:</strong> The rate limiter is in-memory per process. If you scale to multiple workers or instances, replace it with a Redis-backed store so the counter is shared across all processes.</p>
 </blockquote>
 <hr>
+--- 
+
 ## Generating Secret Keys
 
 Run this once in your project folder:
